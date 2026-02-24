@@ -1,0 +1,301 @@
+source,text,true_label,rating,clean_text,word_count,clean_word_count,compound,label,pos_score,neg_score,neu_score,ml_label
+News Sites,A triumph of storytelling that resonates with audiences worldwide.,positive,3,triumph storytelling resonates audiences worldwide,9,5,0.0,neutral,0.0,0.0,1.0,positive
+News Sites,Sales slump as negative word-of-mouth spreads rapidly online.,negative,1,sales slump negative wordofmouth spreads rapidly online,8,7,0.0,neutral,0.0,0.0,1.0,negative
+Social Media,Thread: why this book changed my life 🧵 (1/10),positive,5,thread book changed life,9,4,0.0,neutral,0.0,0.0,1.0,positive
+Amazon Reviews,Overpriced trash. Regret buying this completely.,negative,3,overpriced trash regret buying completely,6,5,-0.765,negative,0.0,0.204,0.796,negative
+News Sites,Controversial new release draws sharp criticism from literary circles.,negative,1,controversial new release draws sharp criticism literary circles,9,8,0.0,neutral,0.0,0.0,1.0,negative
+News Sites,Award-winning author delivers another celebrated masterpiece.,positive,3,awardwinning author delivers another celebrated masterpiece,6,6,0.6705,positive,0.149,0.0,0.851,positive
+Social Media,Anyone else reading this? Thoughts? 🤔,neutral,2,anyone else reading thoughts,6,4,0.0,neutral,0.0,0.0,1.0,neutral
+Social Media,Can't stop recommending this to everyone I know! So good!,positive,5,cannot stop recommending everyone know good,10,6,0.4588,positive,0.091,0.0,0.909,positive
+Amazon Reviews,Damaged item arrived. Poor packaging. Disgusted.,negative,3,damaged item arrived poor packaging disgusted,6,6,-0.7506,negative,0.0,0.188,0.812,negative
+Social Media,"If you haven't read this yet, what are you doing??",positive,5,read yet doing,10,3,0.0,neutral,0.0,0.0,1.0,positive
+News Sites,Boycott trends as readers react angrily to offensive content.,negative,2,boycott trends readers react angrily offensive content,9,7,-0.5423,negative,0.0,0.106,0.894,negative
+Amazon Reviews,"Wonderful story, beautifully written. Five stars!",positive,4,wonderful story beautifully written five stars,6,6,0.6486,positive,0.142,0.0,0.858,positive
+News Sites,Readers express widespread disappointment with recent publication.,negative,1,readers express widespread disappointment recent publication,7,6,-0.5106,negative,0.0,0.103,0.897,negative
+Amazon Reviews,Worst purchase ever. Do not recommend to anyone.,negative,3,worst purchase ever recommend anyone,8,5,-0.25,negative,0.087,0.13,0.783,negative
+Social Media,Honestly so overhyped. Don't waste your time or money.,negative,1,honestly overhyped waste time money,9,5,-0.5423,negative,0.0,0.116,0.884,negative
+News Sites,A triumph of storytelling that resonates with audiences worldwide.,positive,3,triumph storytelling resonates audiences worldwide,9,5,0.0,neutral,0.0,0.0,1.0,positive
+News Sites,Publisher announces revised edition following reader feedback.,neutral,2,publisher announces revised edition following reader feedback,7,7,0.0,neutral,0.0,0.0,1.0,neutral
+News Sites,New title enters bestseller lists amid mixed reader reactions.,neutral,2,new title enters bestseller lists amid mixed reader reactions,9,9,0.0,neutral,0.0,0.0,1.0,neutral
+Social Media,Finally got around to this and it's EVERYTHING 😍,positive,4,finally got around everything,9,4,0.0,neutral,0.0,0.0,1.0,positive
+Social Media,The worst book I've read this year. Hands down.,negative,1,worst book read year hands down,9,6,-0.6124,negative,0.0,0.13,0.87,negative
+Amazon Reviews,Decent read for the price. Does what it says.,neutral,3,decent read price says,9,4,0.2023,positive,0.043,0.0,0.957,neutral
+Social Media,The worst book I've read this year. Hands down.,negative,1,worst book read year hands down,9,6,-0.6124,negative,0.0,0.13,0.87,negative
+News Sites,Study examines reading trends across demographics this quarter.,neutral,3,study examines reading trends across demographics quarter,8,7,0.0,neutral,0.0,0.0,1.0,neutral
+News Sites,Critics praise the latest release as a defining work of the decade.,positive,3,critics praise latest release defining work decade,12,7,0.0,neutral,0.0,0.0,1.0,positive
+Social Media,Anyone else reading this? Thoughts? 🤔,neutral,3,anyone else reading thoughts,6,4,0.0,neutral,0.0,0.0,1.0,neutral
+Amazon Reviews,Book arrived on time. Condition as described.,neutral,3,book arrived time condition described,7,5,0.0,neutral,0.0,0.0,1.0,neutral
+News Sites,Publishers report unprecedented demand driven by exceptional quality.,positive,3,publishers report unprecedented demand driven exceptional quality,8,7,0.7579,positive,0.184,0.0,0.816,positive
+News Sites,Critics slam misleading marketing campaign surrounding new title.,negative,2,critics slam misleading marketing campaign surrounding new title,8,8,-0.4588,negative,0.0,0.083,0.917,negative
+Social Media,Reading this made my whole week better. Love it!,positive,5,reading made whole week better love,9,6,0.743,positive,0.185,0.0,0.815,positive
+News Sites,Sales slump as negative word-of-mouth spreads rapidly online.,negative,2,sales slump negative wordofmouth spreads rapidly online,8,7,0.0,neutral,0.0,0.0,1.0,negative
+Amazon Reviews,Decent read for the price. Does what it says.,neutral,3,decent read price says,9,4,0.2023,positive,0.043,0.0,0.957,neutral
+Social Media,The worst book I've read this year. Hands down.,negative,1,worst book read year hands down,9,6,-0.6124,negative,0.0,0.13,0.87,negative
+Amazon Reviews,"Badly written, confusing story. Could not finish it.",negative,3,badly written confusing story finish,8,5,-0.3182,negative,0.0,0.064,0.936,negative
+Amazon Reviews,Damaged item arrived. Poor packaging. Disgusted.,negative,3,damaged item arrived poor packaging disgusted,6,6,-0.7506,negative,0.0,0.188,0.812,negative
+News Sites,Critics slam misleading marketing campaign surrounding new title.,negative,1,critics slam misleading marketing campaign surrounding new title,8,8,-0.4588,negative,0.0,0.083,0.917,negative
+Social Media,Couldn't get past chapter 2. Painful to read.,negative,1,get past chapter painful read,8,5,0.0,neutral,0.0,0.0,1.0,negative
+Amazon Reviews,Standard quality. Meets basic expectations.,neutral,3,standard quality meets basic expectations,5,5,0.4215,positive,0.091,0.0,0.909,neutral
+Amazon Reviews,Completely misleading description. Very unhappy.,negative,3,completely misleading description unhappy,5,4,-0.7425,negative,0.0,0.202,0.798,negative
+Amazon Reviews,Very disappointed. Expected so much more from this.,negative,3,disappointed expected much,8,3,-0.5106,negative,0.0,0.119,0.881,negative
+Amazon Reviews,"Perfect condition, arrived quickly. Really satisfied.",positive,4,perfect condition arrived quickly really satisfied,6,6,0.8016,positive,0.215,0.0,0.785,positive
+Amazon Reviews,Great value for money. Very happy with this purchase.,positive,4,great value money happy purchase,9,5,0.8481,positive,0.267,0.0,0.733,positive
+Amazon Reviews,"Brilliant writing, engaging plot. A masterpiece.",positive,4,brilliant writing engaging plot masterpiece,6,5,0.8658,positive,0.271,0.0,0.729,positive
+News Sites,Critics slam misleading marketing campaign surrounding new title.,negative,2,critics slam misleading marketing campaign surrounding new title,8,8,-0.4588,negative,0.0,0.083,0.917,negative
+Amazon Reviews,"Badly written, confusing story. Could not finish it.",negative,3,badly written confusing story finish,8,5,-0.3182,negative,0.0,0.064,0.936,negative
+Amazon Reviews,This book is absolutely fantastic! Loved every page.,positive,4,book absolutely fantastic loved page,8,5,0.8604,positive,0.266,0.0,0.734,positive
+Amazon Reviews,Decent read for the price. Does what it says.,neutral,2,decent read price says,9,4,0.2023,positive,0.043,0.0,0.957,neutral
+News Sites,Controversial new release draws sharp criticism from literary circles.,negative,2,controversial new release draws sharp criticism literary circles,9,8,0.0,neutral,0.0,0.0,1.0,negative
+News Sites,Sales records shattered as demand for this title surges globally.,positive,3,sales records shattered demand title surges globally,10,7,0.0,neutral,0.0,0.0,1.0,positive
+Social Media,Reading this made my whole week better. Love it!,positive,4,reading made whole week better love,9,6,0.743,positive,0.185,0.0,0.815,positive
+News Sites,A triumph of storytelling that resonates with audiences worldwide.,positive,3,triumph storytelling resonates audiences worldwide,9,5,0.0,neutral,0.0,0.0,1.0,positive
+Social Media,DNF at page 50. Life is too short for bad books 😤,negative,2,dnf page life short bad books,12,6,-0.4588,negative,0.0,0.091,0.909,negative
+Social Media,"If you haven't read this yet, what are you doing??",positive,4,read yet doing,10,3,0.0,neutral,0.0,0.0,1.0,positive
+News Sites,Award-winning author delivers another celebrated masterpiece.,positive,3,awardwinning author delivers another celebrated masterpiece,6,6,0.6705,positive,0.149,0.0,0.851,positive
+Amazon Reviews,"Terrible book, total waste of money. Very disappointed.",negative,3,terrible book total waste money disappointed,8,6,-0.9042,negative,0.0,0.313,0.687,negative
+News Sites,Study examines reading trends across demographics this quarter.,neutral,2,study examines reading trends across demographics quarter,8,7,0.0,neutral,0.0,0.0,1.0,neutral
+News Sites,New title enters bestseller lists amid mixed reader reactions.,neutral,2,new title enters bestseller lists amid mixed reader reactions,9,9,0.0,neutral,0.0,0.0,1.0,neutral
+Amazon Reviews,"Perfect condition, arrived quickly. Really satisfied.",positive,4,perfect condition arrived quickly really satisfied,6,6,0.8016,positive,0.215,0.0,0.785,positive
+Amazon Reviews,Decent read for the price. Does what it says.,neutral,3,decent read price says,9,4,0.2023,positive,0.043,0.0,0.957,neutral
+Social Media,Disappointed doesn't even begin to cover it 😒,negative,1,disappointed even begin cover,8,4,-0.5106,negative,0.0,0.113,0.887,negative
+Amazon Reviews,"Wonderful story, beautifully written. Five stars!",positive,4,wonderful story beautifully written five stars,6,6,0.6486,positive,0.142,0.0,0.858,positive
+News Sites,New title enters bestseller lists amid mixed reader reactions.,neutral,2,new title enters bestseller lists amid mixed reader reactions,9,9,0.0,neutral,0.0,0.0,1.0,neutral
+Amazon Reviews,"Awful quality, pages falling apart after one read.",negative,3,awful quality pages falling apart one read,8,7,-0.4215,negative,0.06,0.133,0.807,negative
+Amazon Reviews,"Brilliant writing, engaging plot. A masterpiece.",positive,4,brilliant writing engaging plot masterpiece,6,5,0.8658,positive,0.271,0.0,0.729,positive
+Social Media,Not sure how I feel about this one yet.,neutral,2,sure feel one yet,9,4,0.0,neutral,0.0,0.0,1.0,neutral
+Social Media,"If you haven't read this yet, what are you doing??",positive,5,read yet doing,10,3,0.0,neutral,0.0,0.0,1.0,positive
+Amazon Reviews,"Badly written, confusing story. Could not finish it.",negative,3,badly written confusing story finish,8,5,-0.3182,negative,0.0,0.064,0.936,negative
+Amazon Reviews,This book is absolutely fantastic! Loved every page.,positive,4,book absolutely fantastic loved page,8,5,0.8604,positive,0.266,0.0,0.734,positive
+News Sites,Study examines reading trends across demographics this quarter.,neutral,2,study examines reading trends across demographics quarter,8,7,0.0,neutral,0.0,0.0,1.0,neutral
+Amazon Reviews,Okay I guess. Not my favorite but passable.,neutral,2,okay guess favorite passable,8,4,0.6486,positive,0.171,0.0,0.829,neutral
+Social Media,"If you haven't read this yet, what are you doing??",positive,5,read yet doing,10,3,0.0,neutral,0.0,0.0,1.0,positive
+Social Media,Disappointed doesn't even begin to cover it 😒,negative,2,disappointed even begin cover,8,4,-0.5106,negative,0.0,0.113,0.887,negative
+Social Media,Anyone else reading this? Thoughts? 🤔,neutral,3,anyone else reading thoughts,6,4,0.0,neutral,0.0,0.0,1.0,neutral
+News Sites,Readers express widespread disappointment with recent publication.,negative,2,readers express widespread disappointment recent publication,7,6,-0.5106,negative,0.0,0.103,0.897,negative
+Social Media,Not sure how I feel about this one yet.,neutral,2,sure feel one yet,9,4,0.0,neutral,0.0,0.0,1.0,neutral
+Social Media,Just finished this book and WOW what a journey! 🔥 #MustRead,positive,5,finished book wow journey,11,4,0.5423,positive,0.122,0.0,0.878,positive
+News Sites,Readers express widespread disappointment with recent publication.,negative,2,readers express widespread disappointment recent publication,7,6,-0.5106,negative,0.0,0.103,0.897,negative
+Amazon Reviews,Neither great nor terrible. Just a regular book.,neutral,2,neither great nor terrible regular book,8,6,0.1695,positive,0.108,0.079,0.813,neutral
+Amazon Reviews,Outstanding product. Fast delivery and great packaging.,positive,4,outstanding product fast delivery great packaging,7,6,0.8402,positive,0.24,0.0,0.76,positive
+Amazon Reviews,Book arrived on time. Condition as described.,neutral,2,book arrived time condition described,7,5,0.0,neutral,0.0,0.0,1.0,neutral
+News Sites,Library systems report steady circulation numbers for new releases.,neutral,3,library systems report steady circulation numbers new releases,9,8,0.0,neutral,0.0,0.0,1.0,neutral
+Social Media,Anyone else reading this? Thoughts? 🤔,neutral,3,anyone else reading thoughts,6,4,0.0,neutral,0.0,0.0,1.0,neutral
+Social Media,The ending ruined everything. Absolutely furious rn.,negative,2,ending ruined everything absolutely furious rn,7,6,-0.6415,negative,0.0,0.139,0.861,negative
+Amazon Reviews,"Wonderful story, beautifully written. Five stars!",positive,4,wonderful story beautifully written five stars,6,6,0.6486,positive,0.142,0.0,0.858,positive
+Social Media,It's different. I'll give it that.,neutral,3,different give,6,2,0.0,neutral,0.0,0.0,1.0,neutral
+Amazon Reviews,This book is absolutely fantastic! Loved every page.,positive,4,book absolutely fantastic loved page,8,5,0.8604,positive,0.266,0.0,0.734,positive
+Social Media,Honestly so overhyped. Don't waste your time or money.,negative,2,honestly overhyped waste time money,9,5,-0.5423,negative,0.0,0.116,0.884,negative
+Social Media,Started it. We'll see how it goes tbh.,neutral,2,started see goes tbh,8,4,0.0,neutral,0.0,0.0,1.0,neutral
+Amazon Reviews,"Terrible book, total waste of money. Very disappointed.",negative,3,terrible book total waste money disappointed,8,6,-0.9042,negative,0.0,0.313,0.687,negative
+Amazon Reviews,Okay I guess. Not my favorite but passable.,neutral,2,okay guess favorite passable,8,4,0.6486,positive,0.171,0.0,0.829,neutral
+Amazon Reviews,"Badly written, confusing story. Could not finish it.",negative,3,badly written confusing story finish,8,5,-0.3182,negative,0.0,0.064,0.936,negative
+Social Media,Anyone else reading this? Thoughts? 🤔,neutral,3,anyone else reading thoughts,6,4,0.0,neutral,0.0,0.0,1.0,neutral
+Social Media,It's different. I'll give it that.,neutral,2,different give,6,2,0.0,neutral,0.0,0.0,1.0,neutral
+Amazon Reviews,Worst purchase ever. Do not recommend to anyone.,negative,3,worst purchase ever recommend anyone,8,5,-0.25,negative,0.087,0.13,0.783,negative
+News Sites,Critics slam misleading marketing campaign surrounding new title.,negative,2,critics slam misleading marketing campaign surrounding new title,8,8,-0.4588,negative,0.0,0.083,0.917,negative
+Amazon Reviews,Very disappointed. Expected so much more from this.,negative,3,disappointed expected much,8,3,-0.5106,negative,0.0,0.119,0.881,negative
+Amazon Reviews,"Awful quality, pages falling apart after one read.",negative,3,awful quality pages falling apart one read,8,7,-0.4215,negative,0.06,0.133,0.807,negative
+Social Media,Honestly so overhyped. Don't waste your time or money.,negative,2,honestly overhyped waste time money,9,5,-0.5423,negative,0.0,0.116,0.884,negative
+Social Media,Couldn't get past chapter 2. Painful to read.,negative,1,get past chapter painful read,8,5,0.0,neutral,0.0,0.0,1.0,negative
+News Sites,Sales records shattered as demand for this title surges globally.,positive,3,sales records shattered demand title surges globally,10,7,0.0,neutral,0.0,0.0,1.0,positive
+Amazon Reviews,"Brilliant writing, engaging plot. A masterpiece.",positive,4,brilliant writing engaging plot masterpiece,6,5,0.8658,positive,0.271,0.0,0.729,positive
+News Sites,Award-winning author delivers another celebrated masterpiece.,positive,3,awardwinning author delivers another celebrated masterpiece,6,6,0.6705,positive,0.149,0.0,0.851,positive
+Amazon Reviews,Overpriced trash. Regret buying this completely.,negative,3,overpriced trash regret buying completely,6,5,-0.765,negative,0.0,0.204,0.796,negative
+Amazon Reviews,Got it as a gift. Seems fine. Haven't read it yet.,neutral,3,got gift seems fine read yet,11,6,0.25,positive,0.048,0.0,0.952,neutral
+Social Media,Disappointed doesn't even begin to cover it 😒,negative,2,disappointed even begin cover,8,4,-0.5106,negative,0.0,0.113,0.887,negative
+News Sites,Boycott trends as readers react angrily to offensive content.,negative,1,boycott trends readers react angrily offensive content,9,7,-0.5423,negative,0.0,0.106,0.894,negative
+News Sites,Sales slump as negative word-of-mouth spreads rapidly online.,negative,1,sales slump negative wordofmouth spreads rapidly online,8,7,0.0,neutral,0.0,0.0,1.0,negative
+Social Media,Reading this made my whole week better. Love it!,positive,4,reading made whole week better love,9,6,0.743,positive,0.185,0.0,0.815,positive
+Amazon Reviews,Book arrived on time. Condition as described.,neutral,3,book arrived time condition described,7,5,0.0,neutral,0.0,0.0,1.0,neutral
+Social Media,Why does everyone love this?? It's so boring and slow.,negative,1,everyone love boring slow,10,4,-0.0,neutral,0.13,0.13,0.74,negative
+Amazon Reviews,Great value for money. Very happy with this purchase.,positive,4,great value money happy purchase,9,5,0.8481,positive,0.267,0.0,0.733,positive
+Social Media,About halfway through. It's... interesting I guess.,neutral,3,halfway interesting guess,7,3,0.0,neutral,0.0,0.0,1.0,neutral
+News Sites,Critics praise the latest release as a defining work of the decade.,positive,3,critics praise latest release defining work decade,12,7,0.0,neutral,0.0,0.0,1.0,positive
+Amazon Reviews,Standard quality. Meets basic expectations.,neutral,2,standard quality meets basic expectations,5,5,0.4215,positive,0.091,0.0,0.909,neutral
+News Sites,Critics slam misleading marketing campaign surrounding new title.,negative,1,critics slam misleading marketing campaign surrounding new title,8,8,-0.4588,negative,0.0,0.083,0.917,negative
+News Sites,Library systems report steady circulation numbers for new releases.,neutral,3,library systems report steady circulation numbers new releases,9,8,0.0,neutral,0.0,0.0,1.0,neutral
+Social Media,Finally got around to this and it's EVERYTHING 😍,positive,5,finally got around everything,9,4,0.0,neutral,0.0,0.0,1.0,positive
+Social Media,Disappointed doesn't even begin to cover it 😒,negative,2,disappointed even begin cover,8,4,-0.5106,negative,0.0,0.113,0.887,negative
+News Sites,Award-winning author delivers another celebrated masterpiece.,positive,3,awardwinning author delivers another celebrated masterpiece,6,6,0.6705,positive,0.149,0.0,0.851,positive
+Social Media,Can't stop recommending this to everyone I know! So good!,positive,4,cannot stop recommending everyone know good,10,6,0.4588,positive,0.091,0.0,0.909,positive
+News Sites,New title enters bestseller lists amid mixed reader reactions.,neutral,2,new title enters bestseller lists amid mixed reader reactions,9,9,0.0,neutral,0.0,0.0,1.0,neutral
+Amazon Reviews,Completely misleading description. Very unhappy.,negative,3,completely misleading description unhappy,5,4,-0.7425,negative,0.0,0.202,0.798,negative
+Social Media,Honestly so overhyped. Don't waste your time or money.,negative,2,honestly overhyped waste time money,9,5,-0.5423,negative,0.0,0.116,0.884,negative
+Social Media,Just finished this book and WOW what a journey! 🔥 #MustRead,positive,5,finished book wow journey,11,4,0.5423,positive,0.122,0.0,0.878,positive
+Social Media,Honestly so overhyped. Don't waste your time or money.,negative,1,honestly overhyped waste time money,9,5,-0.5423,negative,0.0,0.116,0.884,negative
+Social Media,The ending ruined everything. Absolutely furious rn.,negative,2,ending ruined everything absolutely furious rn,7,6,-0.6415,negative,0.0,0.139,0.861,negative
+News Sites,Market analysts review quarterly book sales figures.,neutral,3,market analysts review quarterly book sales figures,7,7,0.0,neutral,0.0,0.0,1.0,neutral
+Amazon Reviews,Best purchase I've made this year. Amazing quality.,positive,4,best purchase made year amazing quality,8,6,0.8934,positive,0.3,0.0,0.7,positive
+Social Media,Just finished this book and WOW what a journey! 🔥 #MustRead,positive,4,finished book wow journey,11,4,0.5423,positive,0.122,0.0,0.878,positive
+Social Media,Just finished this book and WOW what a journey! 🔥 #MustRead,positive,5,finished book wow journey,11,4,0.5423,positive,0.122,0.0,0.878,positive
+News Sites,Readers express widespread disappointment with recent publication.,negative,2,readers express widespread disappointment recent publication,7,6,-0.5106,negative,0.0,0.103,0.897,negative
+Social Media,Why does everyone love this?? It's so boring and slow.,negative,1,everyone love boring slow,10,4,-0.0,neutral,0.13,0.13,0.74,negative
+Social Media,The ending ruined everything. Absolutely furious rn.,negative,2,ending ruined everything absolutely furious rn,7,6,-0.6415,negative,0.0,0.139,0.861,negative
+Social Media,Thread: why this book changed my life 🧵 (1/10),positive,4,thread book changed life,9,4,0.0,neutral,0.0,0.0,1.0,positive
+Social Media,It's different. I'll give it that.,neutral,2,different give,6,2,0.0,neutral,0.0,0.0,1.0,neutral
+News Sites,Boycott trends as readers react angrily to offensive content.,negative,2,boycott trends readers react angrily offensive content,9,7,-0.5423,negative,0.0,0.106,0.894,negative
+News Sites,Readers and reviewers alike are raving about this outstanding title.,positive,3,readers reviewers alike raving outstanding title,10,6,0.6705,positive,0.149,0.0,0.851,positive
+Social Media,Not sure how I feel about this one yet.,neutral,3,sure feel one yet,9,4,0.0,neutral,0.0,0.0,1.0,neutral
+Social Media,Why does everyone love this?? It's so boring and slow.,negative,2,everyone love boring slow,10,4,-0.0,neutral,0.13,0.13,0.74,negative
+Social Media,Rating: 10/10 would read again and again and again.,positive,5,rating read again again again,9,5,0.0,neutral,0.0,0.0,1.0,positive
+Amazon Reviews,Loved it! My kids enjoyed it too. Perfect gift.,positive,4,loved kids enjoyed perfect gift,9,5,0.8957,positive,0.315,0.0,0.685,positive
+Social Media,This author never disappoints. Another banger! 📚,positive,5,author never disappoints another banger,7,5,-0.431,negative,0.0,0.089,0.911,positive
+Social Media,Not sure how I feel about this one yet.,neutral,3,sure feel one yet,9,4,0.0,neutral,0.0,0.0,1.0,neutral
+Social Media,It's different. I'll give it that.,neutral,2,different give,6,2,0.0,neutral,0.0,0.0,1.0,neutral
+Social Media,Honestly so overhyped. Don't waste your time or money.,negative,1,honestly overhyped waste time money,9,5,-0.5423,negative,0.0,0.116,0.884,negative
+News Sites,Boycott trends as readers react angrily to offensive content.,negative,2,boycott trends readers react angrily offensive content,9,7,-0.5423,negative,0.0,0.106,0.894,negative
+News Sites,Controversial new release draws sharp criticism from literary circles.,negative,2,controversial new release draws sharp criticism literary circles,9,8,0.0,neutral,0.0,0.0,1.0,negative
+Social Media,Started it. We'll see how it goes tbh.,neutral,3,started see goes tbh,8,4,0.0,neutral,0.0,0.0,1.0,neutral
+Amazon Reviews,Standard quality. Meets basic expectations.,neutral,2,standard quality meets basic expectations,5,5,0.4215,positive,0.091,0.0,0.909,neutral
+Amazon Reviews,Very disappointed. Expected so much more from this.,negative,3,disappointed expected much,8,3,-0.5106,negative,0.0,0.119,0.881,negative
+Amazon Reviews,Very disappointed. Expected so much more from this.,negative,3,disappointed expected much,8,3,-0.5106,negative,0.0,0.119,0.881,negative
+News Sites,Critics praise the latest release as a defining work of the decade.,positive,3,critics praise latest release defining work decade,12,7,0.0,neutral,0.0,0.0,1.0,positive
+Social Media,Finally got around to this and it's EVERYTHING 😍,positive,4,finally got around everything,9,4,0.0,neutral,0.0,0.0,1.0,positive
+News Sites,Critics praise the latest release as a defining work of the decade.,positive,3,critics praise latest release defining work decade,12,7,0.0,neutral,0.0,0.0,1.0,positive
+Social Media,Thread: why this book changed my life 🧵 (1/10),positive,5,thread book changed life,9,4,0.0,neutral,0.0,0.0,1.0,positive
+News Sites,Readers express widespread disappointment with recent publication.,negative,1,readers express widespread disappointment recent publication,7,6,-0.5106,negative,0.0,0.103,0.897,negative
+News Sites,Readers express widespread disappointment with recent publication.,negative,2,readers express widespread disappointment recent publication,7,6,-0.5106,negative,0.0,0.103,0.897,negative
+News Sites,Readers and reviewers alike are raving about this outstanding title.,positive,3,readers reviewers alike raving outstanding title,10,6,0.6705,positive,0.149,0.0,0.851,positive
+Amazon Reviews,Great value for money. Very happy with this purchase.,positive,4,great value money happy purchase,9,5,0.8481,positive,0.267,0.0,0.733,positive
+Social Media,The worst book I've read this year. Hands down.,negative,2,worst book read year hands down,9,6,-0.6124,negative,0.0,0.13,0.87,negative
+Amazon Reviews,"Wonderful story, beautifully written. Five stars!",positive,4,wonderful story beautifully written five stars,6,6,0.6486,positive,0.142,0.0,0.858,positive
+News Sites,Publisher announces revised edition following reader feedback.,neutral,2,publisher announces revised edition following reader feedback,7,7,0.0,neutral,0.0,0.0,1.0,neutral
+Social Media,Anyone else reading this? Thoughts? 🤔,neutral,3,anyone else reading thoughts,6,4,0.0,neutral,0.0,0.0,1.0,neutral
+Amazon Reviews,Best purchase I've made this year. Amazing quality.,positive,4,best purchase made year amazing quality,8,6,0.8934,positive,0.3,0.0,0.7,positive
+Amazon Reviews,This book is absolutely fantastic! Loved every page.,positive,4,book absolutely fantastic loved page,8,5,0.8604,positive,0.266,0.0,0.734,positive
+Amazon Reviews,"Wonderful story, beautifully written. Five stars!",positive,4,wonderful story beautifully written five stars,6,6,0.6486,positive,0.142,0.0,0.858,positive
+Social Media,Finally got around to this and it's EVERYTHING 😍,positive,5,finally got around everything,9,4,0.0,neutral,0.0,0.0,1.0,positive
+News Sites,Sales slump as negative word-of-mouth spreads rapidly online.,negative,1,sales slump negative wordofmouth spreads rapidly online,8,7,0.0,neutral,0.0,0.0,1.0,negative
+News Sites,Market analysts review quarterly book sales figures.,neutral,2,market analysts review quarterly book sales figures,7,7,0.0,neutral,0.0,0.0,1.0,neutral
+Social Media,The ending ruined everything. Absolutely furious rn.,negative,2,ending ruined everything absolutely furious rn,7,6,-0.6415,negative,0.0,0.139,0.861,negative
+Amazon Reviews,Waste of time. Nothing like what was advertised.,negative,3,waste time nothing like advertised,8,5,-0.6818,negative,0.0,0.167,0.833,negative
+Amazon Reviews,Book arrived on time. Condition as described.,neutral,2,book arrived time condition described,7,5,0.0,neutral,0.0,0.0,1.0,neutral
+News Sites,Boycott trends as readers react angrily to offensive content.,negative,1,boycott trends readers react angrily offensive content,9,7,-0.5423,negative,0.0,0.106,0.894,negative
+News Sites,Readers express widespread disappointment with recent publication.,negative,2,readers express widespread disappointment recent publication,7,6,-0.5106,negative,0.0,0.103,0.897,negative
+Amazon Reviews,"It's okay. Some parts are good, others not so much.",neutral,2,okay parts good others much,10,5,0.5423,positive,0.122,0.0,0.878,neutral
+Amazon Reviews,Not worth it at all. Boring and poorly written.,negative,3,worth boring poorly written,9,4,-0.4215,negative,0.0,0.091,0.909,negative
+News Sites,Sales slump as negative word-of-mouth spreads rapidly online.,negative,2,sales slump negative wordofmouth spreads rapidly online,8,7,0.0,neutral,0.0,0.0,1.0,negative
+Social Media,Finally got around to this and it's EVERYTHING 😍,positive,5,finally got around everything,9,4,0.0,neutral,0.0,0.0,1.0,positive
+Amazon Reviews,"Incredible read, couldn't put it down. Highly recommend!",positive,4,incredible read put down highly recommend,8,6,0.8313,positive,0.234,0.0,0.766,positive
+News Sites,Sales slump as negative word-of-mouth spreads rapidly online.,negative,1,sales slump negative wordofmouth spreads rapidly online,8,7,0.0,neutral,0.0,0.0,1.0,negative
+Social Media,Rating: 10/10 would read again and again and again.,positive,5,rating read again again again,9,5,0.0,neutral,0.0,0.0,1.0,positive
+News Sites,Controversial new release draws sharp criticism from literary circles.,negative,1,controversial new release draws sharp criticism literary circles,9,8,0.0,neutral,0.0,0.0,1.0,negative
+Amazon Reviews,"Brilliant writing, engaging plot. A masterpiece.",positive,4,brilliant writing engaging plot masterpiece,6,5,0.8658,positive,0.271,0.0,0.729,positive
+News Sites,Sales slump as negative word-of-mouth spreads rapidly online.,negative,1,sales slump negative wordofmouth spreads rapidly online,8,7,0.0,neutral,0.0,0.0,1.0,negative
+News Sites,Critics praise the latest release as a defining work of the decade.,positive,3,critics praise latest release defining work decade,12,7,0.0,neutral,0.0,0.0,1.0,positive
+Social Media,Just finished this book and WOW what a journey! 🔥 #MustRead,positive,5,finished book wow journey,11,4,0.5423,positive,0.122,0.0,0.878,positive
+News Sites,Study examines reading trends across demographics this quarter.,neutral,2,study examines reading trends across demographics quarter,8,7,0.0,neutral,0.0,0.0,1.0,neutral
+News Sites,Publisher announces revised edition following reader feedback.,neutral,3,publisher announces revised edition following reader feedback,7,7,0.0,neutral,0.0,0.0,1.0,neutral
+Social Media,Rating: 10/10 would read again and again and again.,positive,4,rating read again again again,9,5,0.0,neutral,0.0,0.0,1.0,positive
+Amazon Reviews,"Perfect condition, arrived quickly. Really satisfied.",positive,4,perfect condition arrived quickly really satisfied,6,6,0.8016,positive,0.215,0.0,0.785,positive
+Amazon Reviews,Great value for money. Very happy with this purchase.,positive,4,great value money happy purchase,9,5,0.8481,positive,0.267,0.0,0.733,positive
+Amazon Reviews,"Wonderful story, beautifully written. Five stars!",positive,4,wonderful story beautifully written five stars,6,6,0.6486,positive,0.142,0.0,0.858,positive
+Social Media,Disappointed doesn't even begin to cover it 😒,negative,2,disappointed even begin cover,8,4,-0.5106,negative,0.0,0.113,0.887,negative
+News Sites,Market analysts review quarterly book sales figures.,neutral,3,market analysts review quarterly book sales figures,7,7,0.0,neutral,0.0,0.0,1.0,neutral
+News Sites,Critics slam misleading marketing campaign surrounding new title.,negative,2,critics slam misleading marketing campaign surrounding new title,8,8,-0.4588,negative,0.0,0.083,0.917,negative
+News Sites,Controversial new release draws sharp criticism from literary circles.,negative,1,controversial new release draws sharp criticism literary circles,9,8,0.0,neutral,0.0,0.0,1.0,negative
+Amazon Reviews,"Perfect condition, arrived quickly. Really satisfied.",positive,4,perfect condition arrived quickly really satisfied,6,6,0.8016,positive,0.215,0.0,0.785,positive
+News Sites,Controversial new release draws sharp criticism from literary circles.,negative,1,controversial new release draws sharp criticism literary circles,9,8,0.0,neutral,0.0,0.0,1.0,negative
+News Sites,Boycott trends as readers react angrily to offensive content.,negative,1,boycott trends readers react angrily offensive content,9,7,-0.5423,negative,0.0,0.106,0.894,negative
+Amazon Reviews,"Awful quality, pages falling apart after one read.",negative,3,awful quality pages falling apart one read,8,7,-0.4215,negative,0.06,0.133,0.807,negative
+News Sites,Publisher announces revised edition following reader feedback.,neutral,3,publisher announces revised edition following reader feedback,7,7,0.0,neutral,0.0,0.0,1.0,neutral
+Amazon Reviews,"Brilliant writing, engaging plot. A masterpiece.",positive,4,brilliant writing engaging plot masterpiece,6,5,0.8658,positive,0.271,0.0,0.729,positive
+Social Media,Honestly so overhyped. Don't waste your time or money.,negative,2,honestly overhyped waste time money,9,5,-0.5423,negative,0.0,0.116,0.884,negative
+Amazon Reviews,Worst purchase ever. Do not recommend to anyone.,negative,3,worst purchase ever recommend anyone,8,5,-0.25,negative,0.087,0.13,0.783,negative
+News Sites,New title enters bestseller lists amid mixed reader reactions.,neutral,3,new title enters bestseller lists amid mixed reader reactions,9,9,0.0,neutral,0.0,0.0,1.0,neutral
+Social Media,Honestly so overhyped. Don't waste your time or money.,negative,2,honestly overhyped waste time money,9,5,-0.5423,negative,0.0,0.116,0.884,negative
+News Sites,Critics praise the latest release as a defining work of the decade.,positive,3,critics praise latest release defining work decade,12,7,0.0,neutral,0.0,0.0,1.0,positive
+News Sites,Controversial new release draws sharp criticism from literary circles.,negative,2,controversial new release draws sharp criticism literary circles,9,8,0.0,neutral,0.0,0.0,1.0,negative
+Social Media,Can't stop recommending this to everyone I know! So good!,positive,4,cannot stop recommending everyone know good,10,6,0.4588,positive,0.091,0.0,0.909,positive
+Amazon Reviews,Average book. Nothing special but not bad either.,neutral,3,average book nothing special bad either,8,6,0.2453,positive,0.071,0.024,0.905,neutral
+Social Media,Rating: 10/10 would read again and again and again.,positive,4,rating read again again again,9,5,0.0,neutral,0.0,0.0,1.0,positive
+Social Media,It's different. I'll give it that.,neutral,2,different give,6,2,0.0,neutral,0.0,0.0,1.0,neutral
+News Sites,A triumph of storytelling that resonates with audiences worldwide.,positive,3,triumph storytelling resonates audiences worldwide,9,5,0.0,neutral,0.0,0.0,1.0,positive
+Amazon Reviews,Exceeded my expectations. Will definitely buy again.,positive,4,exceeded expectations definitely buy again,7,5,0.5423,positive,0.116,0.0,0.884,positive
+Amazon Reviews,Outstanding product. Fast delivery and great packaging.,positive,4,outstanding product fast delivery great packaging,7,6,0.8402,positive,0.24,0.0,0.76,positive
+News Sites,Publishers report unprecedented demand driven by exceptional quality.,positive,3,publishers report unprecedented demand driven exceptional quality,8,7,0.7579,positive,0.184,0.0,0.816,positive
+Amazon Reviews,This book is absolutely fantastic! Loved every page.,positive,4,book absolutely fantastic loved page,8,5,0.8604,positive,0.266,0.0,0.734,positive
+Amazon Reviews,Loved it! My kids enjoyed it too. Perfect gift.,positive,4,loved kids enjoyed perfect gift,9,5,0.8957,positive,0.315,0.0,0.685,positive
+News Sites,A triumph of storytelling that resonates with audiences worldwide.,positive,3,triumph storytelling resonates audiences worldwide,9,5,0.0,neutral,0.0,0.0,1.0,positive
+Social Media,Just finished this book and WOW what a journey! 🔥 #MustRead,positive,5,finished book wow journey,11,4,0.5423,positive,0.122,0.0,0.878,positive
+Amazon Reviews,Worst purchase ever. Do not recommend to anyone.,negative,3,worst purchase ever recommend anyone,8,5,-0.25,negative,0.087,0.13,0.783,negative
+Social Media,Reading this made my whole week better. Love it!,positive,5,reading made whole week better love,9,6,0.743,positive,0.185,0.0,0.815,positive
+News Sites,Sales slump as negative word-of-mouth spreads rapidly online.,negative,1,sales slump negative wordofmouth spreads rapidly online,8,7,0.0,neutral,0.0,0.0,1.0,negative
+News Sites,Critics slam misleading marketing campaign surrounding new title.,negative,1,critics slam misleading marketing campaign surrounding new title,8,8,-0.4588,negative,0.0,0.083,0.917,negative
+Social Media,The worst book I've read this year. Hands down.,negative,1,worst book read year hands down,9,6,-0.6124,negative,0.0,0.13,0.87,negative
+Amazon Reviews,"Brilliant writing, engaging plot. A masterpiece.",positive,4,brilliant writing engaging plot masterpiece,6,5,0.8658,positive,0.271,0.0,0.729,positive
+News Sites,New title enters bestseller lists amid mixed reader reactions.,neutral,2,new title enters bestseller lists amid mixed reader reactions,9,9,0.0,neutral,0.0,0.0,1.0,neutral
+Social Media,Disappointed doesn't even begin to cover it 😒,negative,1,disappointed even begin cover,8,4,-0.5106,negative,0.0,0.113,0.887,negative
+Amazon Reviews,Overpriced trash. Regret buying this completely.,negative,3,overpriced trash regret buying completely,6,5,-0.765,negative,0.0,0.204,0.796,negative
+News Sites,Library systems report steady circulation numbers for new releases.,neutral,2,library systems report steady circulation numbers new releases,9,8,0.0,neutral,0.0,0.0,1.0,neutral
+News Sites,Sales records shattered as demand for this title surges globally.,positive,3,sales records shattered demand title surges globally,10,7,0.0,neutral,0.0,0.0,1.0,positive
+Amazon Reviews,Not worth it at all. Boring and poorly written.,negative,3,worth boring poorly written,9,4,-0.4215,negative,0.0,0.091,0.909,negative
+News Sites,Controversial new release draws sharp criticism from literary circles.,negative,2,controversial new release draws sharp criticism literary circles,9,8,0.0,neutral,0.0,0.0,1.0,negative
+News Sites,Market analysts review quarterly book sales figures.,neutral,3,market analysts review quarterly book sales figures,7,7,0.0,neutral,0.0,0.0,1.0,neutral
+News Sites,Readers express widespread disappointment with recent publication.,negative,2,readers express widespread disappointment recent publication,7,6,-0.5106,negative,0.0,0.103,0.897,negative
+Social Media,The ending ruined everything. Absolutely furious rn.,negative,1,ending ruined everything absolutely furious rn,7,6,-0.6415,negative,0.0,0.139,0.861,negative
+Amazon Reviews,Not worth it at all. Boring and poorly written.,negative,3,worth boring poorly written,9,4,-0.4215,negative,0.0,0.091,0.909,negative
+Amazon Reviews,Best purchase I've made this year. Amazing quality.,positive,4,best purchase made year amazing quality,8,6,0.8934,positive,0.3,0.0,0.7,positive
+Amazon Reviews,Waste of time. Nothing like what was advertised.,negative,3,waste time nothing like advertised,8,5,-0.6818,negative,0.0,0.167,0.833,negative
+News Sites,Critics praise the latest release as a defining work of the decade.,positive,3,critics praise latest release defining work decade,12,7,0.0,neutral,0.0,0.0,1.0,positive
+News Sites,Award-winning author delivers another celebrated masterpiece.,positive,3,awardwinning author delivers another celebrated masterpiece,6,6,0.6705,positive,0.149,0.0,0.851,positive
+News Sites,Readers express widespread disappointment with recent publication.,negative,2,readers express widespread disappointment recent publication,7,6,-0.5106,negative,0.0,0.103,0.897,negative
+News Sites,Critics praise the latest release as a defining work of the decade.,positive,3,critics praise latest release defining work decade,12,7,0.0,neutral,0.0,0.0,1.0,positive
+Social Media,Can't stop recommending this to everyone I know! So good!,positive,5,cannot stop recommending everyone know good,10,6,0.4588,positive,0.091,0.0,0.909,positive
+Amazon Reviews,This book is absolutely fantastic! Loved every page.,positive,4,book absolutely fantastic loved page,8,5,0.8604,positive,0.266,0.0,0.734,positive
+News Sites,Publishers report unprecedented demand driven by exceptional quality.,positive,3,publishers report unprecedented demand driven exceptional quality,8,7,0.7579,positive,0.184,0.0,0.816,positive
+Social Media,Just finished this book and WOW what a journey! 🔥 #MustRead,positive,5,finished book wow journey,11,4,0.5423,positive,0.122,0.0,0.878,positive
+Social Media,Can't stop recommending this to everyone I know! So good!,positive,4,cannot stop recommending everyone know good,10,6,0.4588,positive,0.091,0.0,0.909,positive
+News Sites,A triumph of storytelling that resonates with audiences worldwide.,positive,3,triumph storytelling resonates audiences worldwide,9,5,0.0,neutral,0.0,0.0,1.0,positive
+News Sites,Readers and reviewers alike are raving about this outstanding title.,positive,3,readers reviewers alike raving outstanding title,10,6,0.6705,positive,0.149,0.0,0.851,positive
+Amazon Reviews,"Brilliant writing, engaging plot. A masterpiece.",positive,4,brilliant writing engaging plot masterpiece,6,5,0.8658,positive,0.271,0.0,0.729,positive
+Social Media,Anyone else reading this? Thoughts? 🤔,neutral,3,anyone else reading thoughts,6,4,0.0,neutral,0.0,0.0,1.0,neutral
+Amazon Reviews,Best purchase I've made this year. Amazing quality.,positive,4,best purchase made year amazing quality,8,6,0.8934,positive,0.3,0.0,0.7,positive
+Social Media,The worst book I've read this year. Hands down.,negative,2,worst book read year hands down,9,6,-0.6124,negative,0.0,0.13,0.87,negative
+Amazon Reviews,Waste of time. Nothing like what was advertised.,negative,3,waste time nothing like advertised,8,5,-0.6818,negative,0.0,0.167,0.833,negative
+Social Media,Finally got around to this and it's EVERYTHING 😍,positive,5,finally got around everything,9,4,0.0,neutral,0.0,0.0,1.0,positive
+Social Media,Rating: 10/10 would read again and again and again.,positive,5,rating read again again again,9,5,0.0,neutral,0.0,0.0,1.0,positive
+Amazon Reviews,Average book. Nothing special but not bad either.,neutral,2,average book nothing special bad either,8,6,0.2453,positive,0.071,0.024,0.905,neutral
+Amazon Reviews,"Awful quality, pages falling apart after one read.",negative,3,awful quality pages falling apart one read,8,7,-0.4215,negative,0.06,0.133,0.807,negative
+News Sites,Critics praise the latest release as a defining work of the decade.,positive,3,critics praise latest release defining work decade,12,7,0.0,neutral,0.0,0.0,1.0,positive
+Amazon Reviews,Great value for money. Very happy with this purchase.,positive,4,great value money happy purchase,9,5,0.8481,positive,0.267,0.0,0.733,positive
+Amazon Reviews,Best purchase I've made this year. Amazing quality.,positive,4,best purchase made year amazing quality,8,6,0.8934,positive,0.3,0.0,0.7,positive
+Amazon Reviews,"Perfect condition, arrived quickly. Really satisfied.",positive,4,perfect condition arrived quickly really satisfied,6,6,0.8016,positive,0.215,0.0,0.785,positive
+News Sites,Critics praise the latest release as a defining work of the decade.,positive,3,critics praise latest release defining work decade,12,7,0.0,neutral,0.0,0.0,1.0,positive
+Amazon Reviews,"Wonderful story, beautifully written. Five stars!",positive,4,wonderful story beautifully written five stars,6,6,0.6486,positive,0.142,0.0,0.858,positive
+Amazon Reviews,Outstanding product. Fast delivery and great packaging.,positive,4,outstanding product fast delivery great packaging,7,6,0.8402,positive,0.24,0.0,0.76,positive
+Social Media,Rating: 10/10 would read again and again and again.,positive,4,rating read again again again,9,5,0.0,neutral,0.0,0.0,1.0,positive
+News Sites,Sales slump as negative word-of-mouth spreads rapidly online.,negative,2,sales slump negative wordofmouth spreads rapidly online,8,7,0.0,neutral,0.0,0.0,1.0,negative
+Social Media,Can't stop recommending this to everyone I know! So good!,positive,5,cannot stop recommending everyone know good,10,6,0.4588,positive,0.091,0.0,0.909,positive
+News Sites,Sales slump as negative word-of-mouth spreads rapidly online.,negative,1,sales slump negative wordofmouth spreads rapidly online,8,7,0.0,neutral,0.0,0.0,1.0,negative
+News Sites,Sales slump as negative word-of-mouth spreads rapidly online.,negative,2,sales slump negative wordofmouth spreads rapidly online,8,7,0.0,neutral,0.0,0.0,1.0,negative
+Amazon Reviews,Loved it! My kids enjoyed it too. Perfect gift.,positive,4,loved kids enjoyed perfect gift,9,5,0.8957,positive,0.315,0.0,0.685,positive
+Amazon Reviews,Waste of time. Nothing like what was advertised.,negative,3,waste time nothing like advertised,8,5,-0.6818,negative,0.0,0.167,0.833,negative
+Social Media,Disappointed doesn't even begin to cover it 😒,negative,2,disappointed even begin cover,8,4,-0.5106,negative,0.0,0.113,0.887,negative
+Social Media,Can't stop recommending this to everyone I know! So good!,positive,5,cannot stop recommending everyone know good,10,6,0.4588,positive,0.091,0.0,0.909,positive
+News Sites,Market analysts review quarterly book sales figures.,neutral,3,market analysts review quarterly book sales figures,7,7,0.0,neutral,0.0,0.0,1.0,neutral
+Social Media,This author never disappoints. Another banger! 📚,positive,5,author never disappoints another banger,7,5,-0.431,negative,0.0,0.089,0.911,positive
+Social Media,Finally got around to this and it's EVERYTHING 😍,positive,5,finally got around everything,9,4,0.0,neutral,0.0,0.0,1.0,positive
+Amazon Reviews,Okay I guess. Not my favorite but passable.,neutral,2,okay guess favorite passable,8,4,0.6486,positive,0.171,0.0,0.829,neutral
+Amazon Reviews,Worst purchase ever. Do not recommend to anyone.,negative,3,worst purchase ever recommend anyone,8,5,-0.25,negative,0.087,0.13,0.783,negative
+News Sites,Boycott trends as readers react angrily to offensive content.,negative,2,boycott trends readers react angrily offensive content,9,7,-0.5423,negative,0.0,0.106,0.894,negative
+News Sites,Boycott trends as readers react angrily to offensive content.,negative,1,boycott trends readers react angrily offensive content,9,7,-0.5423,negative,0.0,0.106,0.894,negative
+Amazon Reviews,Very disappointed. Expected so much more from this.,negative,3,disappointed expected much,8,3,-0.5106,negative,0.0,0.119,0.881,negative
+Social Media,Can't stop recommending this to everyone I know! So good!,positive,5,cannot stop recommending everyone know good,10,6,0.4588,positive,0.091,0.0,0.909,positive
+News Sites,Critics praise the latest release as a defining work of the decade.,positive,3,critics praise latest release defining work decade,12,7,0.0,neutral,0.0,0.0,1.0,positive
+Social Media,Reading this made my whole week better. Love it!,positive,5,reading made whole week better love,9,6,0.743,positive,0.185,0.0,0.815,positive
+News Sites,Critics praise the latest release as a defining work of the decade.,positive,3,critics praise latest release defining work decade,12,7,0.0,neutral,0.0,0.0,1.0,positive
+Social Media,Reading this made my whole week better. Love it!,positive,4,reading made whole week better love,9,6,0.743,positive,0.185,0.0,0.815,positive
+Social Media,Why does everyone love this?? It's so boring and slow.,negative,1,everyone love boring slow,10,4,-0.0,neutral,0.13,0.13,0.74,negative
+Social Media,Thread: why this book changed my life 🧵 (1/10),positive,4,thread book changed life,9,4,0.0,neutral,0.0,0.0,1.0,positive
+Amazon Reviews,Decent read for the price. Does what it says.,neutral,3,decent read price says,9,4,0.2023,positive,0.043,0.0,0.957,neutral
+Amazon Reviews,Neither great nor terrible. Just a regular book.,neutral,2,neither great nor terrible regular book,8,6,0.1695,positive,0.108,0.079,0.813,neutral
+News Sites,Boycott trends as readers react angrily to offensive content.,negative,1,boycott trends readers react angrily offensive content,9,7,-0.5423,negative,0.0,0.106,0.894,negative
+Social Media,Rating: 10/10 would read again and again and again.,positive,4,rating read again again again,9,5,0.0,neutral,0.0,0.0,1.0,positive
+News Sites,A triumph of storytelling that resonates with audiences worldwide.,positive,3,triumph storytelling resonates audiences worldwide,9,5,0.0,neutral,0.0,0.0,1.0,positive
+Amazon Reviews,Loved it! My kids enjoyed it too. Perfect gift.,positive,4,loved kids enjoyed perfect gift,9,5,0.8957,positive,0.315,0.0,0.685,positive
+Social Media,Honestly so overhyped. Don't waste your time or money.,negative,2,honestly overhyped waste time money,9,5,-0.5423,negative,0.0,0.116,0.884,negative
+Amazon Reviews,"Brilliant writing, engaging plot. A masterpiece.",positive,4,brilliant writing engaging plot masterpiece,6,5,0.8658,positive,0.271,0.0,0.729,positive
+Social Media,The ending ruined everything. Absolutely furious rn.,negative,2,ending ruined everything absolutely furious rn,7,6,-0.6415,negative,0.0,0.139,0.861,negative
+News Sites,Award-winning author delivers another celebrated masterpiece.,positive,3,awardwinning author delivers another celebrated masterpiece,6,6,0.6705,positive,0.149,0.0,0.851,positive
+Social Media,Anyone else reading this? Thoughts? 🤔,neutral,2,anyone else reading thoughts,6,4,0.0,neutral,0.0,0.0,1.0,neutral

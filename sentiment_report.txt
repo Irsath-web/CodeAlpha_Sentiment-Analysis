@@ -1,0 +1,43 @@
+
+============================================================
+  SENTIMENT ANALYSIS REPORT
+  Generated : 2026-02-24 10:18:56
+  Dataset   : 300 reviews
+============================================================
+
+1. OVERALL SENTIMENT
+   Positive  : 95 (31.7%)
+   Negative  : 90 (30.0%)
+   Neutral   : 115 (38.3%)
+   Avg score : 0.0502
+
+2. BY SOURCE
+   Amazon Reviews: avg=0.2482 pos=62% neg=34%
+   News Sites: avg=-0.0438 pos=12% neg=25%
+   Social Media: avg=-0.0537 pos=21% neg=31%
+
+3. TOP EMOTIONS
+   trust         : 142 mentions
+   anger         : 80 mentions
+   sadness         : 80 mentions
+   joy         : 78 mentions
+
+4. ML MODEL PERFORMANCE
+   Logistic Regression: Accuracy=97.0% F1=96.8% CV=97.00±1.94%
+   Naive Bayes: Accuracy=97.3% F1=97.2% CV=97.33±1.70%
+
+5. BUSINESS INSIGHTS
+   - High negative sentiment (30.0%) — address product issues urgently.
+   - Amazon Reviews is most positive channel — amplify presence there.
+   - Joy dominates — customers are satisfied. Great for testimonials.
+
+6. OUTPUT FILES
+   output/charts/01_sentiment_distribution.png
+   output/charts/02_compound_scores.png
+   output/charts/03_sentiment_by_source.png
+   output/charts/04_emotion_radar.png
+   output/charts/05_confusion_matrix.png
+   output/charts/06_score_heatmap.png
+   data/processed/reviews_sentiment.csv
+
+============================================================
